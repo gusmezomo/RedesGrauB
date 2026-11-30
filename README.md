@@ -206,7 +206,7 @@ SNR_PIPELINE_DB = 3               # SNR (em dB) usada na etapa 1 (pipeline passo
 
 **O que mostra:** a BER dos 4 cenários de 0 a 9 dB, junto com a curva teórica (tracejada). O eixo vertical está em escala logarítmica: cada linha da grade representa 10 vezes menos erros.
 
-**Conclusão:** as 4 curvas ficam em cima da curva teórica. Isso mostra que a **simulação está correta** e que **os 4 cenários erram na mesma proporção**. Por exemplo, a 7 dB a BER teórica é 7,7 × 10⁻⁴, e os 4 cenários ficaram entre 7,7 e 7,9 × 10⁻⁴. A diferença entre os cenários não está nos erros, e sim na velocidade (ver 6.4). As pequenas variações em 8 e 9 dB são normais: ali aparecem poucos erros (de 4 a 7), então a sorte do ruído pesa mais.
+**Conclusão:** as 4 curvas ficam em cima da curva teórica. Isso mostra que a **simulação está correta** e que **os 4 cenários erram na mesma proporção**. Por exemplo, a 4 dB a BER teórica é 1,25 × 10⁻², e os 4 cenários ficaram entre 1,22 e 1,26 × 10⁻². A diferença entre os cenários não está nos erros, e sim na velocidade (ver 6.4). As pequenas variações em 8 e 9 dB são normais: ali aparecem poucos erros (de 30 a 46 a 8 dB, e só de 4 a 7 a 9 dB), então a sorte do ruído pesa mais.
 
 ### 6.2 Comparação de modulações (BPSK × QPSK)
 ![BER x SNR - Comparação de modulações](resultados/ber_modulacoes.png)
