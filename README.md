@@ -238,6 +238,8 @@ SNR_PIPELINE_DB = 3               # SNR (em dB) usada na etapa 1 (pipeline passo
 - **Codificação:** o Manchester troca metade da velocidade por sincronismo e detecção de erros, mas não reduz os erros.
 - **Para reduzir a BER sem aumentar a SNR**, seria preciso um código **corretor** de erros, como o Hamming (aula 10), que ficou fora do escopo. É isso que permite chegar mais perto do limite de Shannon (aula 12).
 
+**Em resumo:** os 4 cenários erram na mesma proporção. A diferença está na eficiência: o QPSK dobra a velocidade sem perder qualidade, e o Manchester troca metade da velocidade por sincronismo e detecção de erros. Para corrigir erros de verdade, seria preciso um código corretor, como o Hamming.
+
 ---
 
 ## 8. Limitações
